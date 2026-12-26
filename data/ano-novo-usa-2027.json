@@ -77,6 +77,17 @@
         0
       ],
       "desc": "Rodinhas da mala"
+    },
+    {
+      "id": "exp-my4mcnqi-8is9b",
+      "date": "2026-09-21",
+      "value": 734.81,
+      "payer": "Gerson",
+      "parts": [
+        0,
+        1
+      ],
+      "desc": "Hotel Loews - Los Angeles"
     }
   ],
   "createdAt": "2026-08-21"

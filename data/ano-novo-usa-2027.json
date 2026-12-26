@@ -66,6 +66,17 @@
         1
       ],
       "desc": "Hotel Home 2 Suites by Hilton - Kingman"
+    },
+    {
+      "id": "exp-my4jy7ex-p1u8l",
+      "date": "2026-10-16",
+      "value": 21.39,
+      "payer": "Luiz",
+      "parts": [
+        1,
+        0
+      ],
+      "desc": "Rodinhas da mala"
     }
   ],
   "createdAt": "2026-08-21"

@@ -88,6 +88,17 @@
         1
       ],
       "desc": "Hotel Loews - Los Angeles"
+    },
+    {
+      "id": "exp-my7gjfzv-b4fao",
+      "date": "2026-12-28",
+      "value": 926.5,
+      "payer": "Luiz",
+      "parts": [
+        2,
+        3
+      ],
+      "desc": "“O” by Cirque du Soleil"
     }
   ],
   "createdAt": "2026-08-21"

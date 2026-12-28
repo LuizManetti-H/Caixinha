@@ -781,6 +781,17 @@
         1
       ],
       "desc": "Metro"
+    },
+    {
+      "id": "exp-my7cbisw-zyiye",
+      "date": "2026-11-17",
+      "value": 32.98,
+      "payer": "JC",
+      "parts": [
+        1,
+        1
+      ],
+      "desc": "Foreign Fee"
     }
   ],
   "createdAt": "2026-08-07"

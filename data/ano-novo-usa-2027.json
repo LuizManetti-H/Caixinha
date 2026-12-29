@@ -110,6 +110,17 @@
         1
       ],
       "desc": "Mala despachada"
+    },
+    {
+      "id": "exp-my8126b3-cmuyt",
+      "date": "2026-12-29",
+      "value": 1,
+      "payer": "Gerson",
+      "parts": [
+        1,
+        1
+      ],
+      "desc": "LuBlu - almoco"
     }
   ],
   "createdAt": "2026-08-21"

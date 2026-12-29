@@ -99,6 +99,17 @@
         3
       ],
       "desc": "“O” by Cirque du Soleil"
+    },
+    {
+      "id": "exp-my810s2z-5bp8c",
+      "date": "2026-09-05",
+      "value": 98,
+      "payer": "Luiz",
+      "parts": [
+        1,
+        1
+      ],
+      "desc": "Mala despachada"
     }
   ],
   "createdAt": "2026-08-21"

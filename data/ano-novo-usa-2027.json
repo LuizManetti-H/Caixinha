@@ -121,6 +121,17 @@
         16.9
       ],
       "desc": "LuBlu - almoco (validar NF)"
+    },
+    {
+      "id": "exp-my842rze-sftqj",
+      "date": "2026-12-28",
+      "value": 142.74,
+      "payer": "Gerson",
+      "parts": [
+        51,
+        65
+      ],
+      "desc": "Jantar - Moon Thai"
     }
   ],
   "createdAt": "2026-08-21"

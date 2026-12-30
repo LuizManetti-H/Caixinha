@@ -154,6 +154,17 @@
         1
       ],
       "desc": "Luxor - Property Fee"
+    },
+    {
+      "id": "exp-my9vxrp3-gltre",
+      "date": "2026-12-29",
+      "value": 60,
+      "payer": "Luiz",
+      "parts": [
+        1,
+        1
+      ],
+      "desc": "Luxor - Estacionamento"
     }
   ],
   "createdAt": "2026-08-21"

@@ -132,6 +132,17 @@
         65
       ],
       "desc": "Jantar - Moon Thai"
+    },
+    {
+      "id": "exp-my9mayzq-48l73",
+      "date": "2026-12-29",
+      "value": 32.77,
+      "payer": "Luiz",
+      "parts": [
+        14.34,
+        15.45
+      ],
+      "desc": "Pizza - Aeroporto"
     }
   ],
   "createdAt": "2026-08-21"

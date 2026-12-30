@@ -143,6 +143,17 @@
         15.45
       ],
       "desc": "Pizza - Aeroporto"
+    },
+    {
+      "id": "exp-my9vgoqa-2596t",
+      "date": "2026-12-29",
+      "value": 153.06,
+      "payer": "Luiz",
+      "parts": [
+        1,
+        1
+      ],
+      "desc": "Luxor - Property Tax"
     }
   ],
   "createdAt": "2026-08-21"

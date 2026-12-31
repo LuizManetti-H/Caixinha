@@ -176,6 +176,17 @@
         53.85
       ],
       "desc": "Strat - Tower"
+    },
+    {
+      "id": "exp-myb8fqx8-min5v",
+      "date": "2026-12-31",
+      "value": 156.3,
+      "payer": "Gerson",
+      "parts": [
+        1,
+        0
+      ],
+      "desc": "Luxor - Property Fee"
     }
   ],
   "createdAt": "2026-08-21"

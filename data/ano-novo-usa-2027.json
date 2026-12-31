@@ -165,6 +165,17 @@
         1
       ],
       "desc": "Luxor - Estacionamento"
+    },
+    {
+      "id": "exp-myav34vx-jasg3",
+      "date": "2026-12-30",
+      "value": 116.75,
+      "payer": "Gerson",
+      "parts": [
+        37.9,
+        53.85
+      ],
+      "desc": "Strat - Tower"
     }
   ],
   "createdAt": "2026-08-21"

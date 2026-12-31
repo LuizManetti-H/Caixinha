@@ -187,6 +187,17 @@
         0
       ],
       "desc": "Luxor - Property Fee"
+    },
+    {
+      "id": "exp-myb8jrx3-9lx6o",
+      "date": "2026-12-30",
+      "value": 213.29,
+      "payer": "Gerson",
+      "parts": [
+        73,
+        91
+      ],
+      "desc": "Jantar - Tratoria Reggiano"
     }
   ],
   "createdAt": "2026-08-21"

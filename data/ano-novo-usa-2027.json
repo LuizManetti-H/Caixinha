@@ -198,6 +198,17 @@
         91
       ],
       "desc": "Jantar - Tratoria Reggiano"
+    },
+    {
+      "id": "exp-mycn54q3-4s5nh",
+      "date": "2026-12-31",
+      "value": 374.88,
+      "payer": "Gerson",
+      "parts": [
+        130.5,
+        161.5
+      ],
+      "desc": "Jantar - RPM Italian"
     }
   ],
   "createdAt": "2026-08-21"
